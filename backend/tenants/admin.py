@@ -1,0 +1,10 @@
+from django.contrib import admin
+from.models import Tenant
+@admin.register(Tenant)
+class TenantAdmin(admin.ModelAdmin):
+    list_display=('id','name','slug','created_at','is_active')
+    list_filter=('is_acive',)
+    search_fields=('name','slug')
+    prepopulated_fields={'slug':('name')}
+
+# Register your models here.
