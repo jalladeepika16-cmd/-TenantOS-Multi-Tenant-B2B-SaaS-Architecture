@@ -16,7 +16,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from tenants import views as tenant_views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path("api/tenants/", tenant_views.create_tenant),
+    path("api/tenants/current/", tenant_views.current_tenant),
 ]
