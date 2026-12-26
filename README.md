@@ -17,5 +17,10 @@ and each company can only see its own data.
 - Every table has a tenant_id
 - Every request is filtered by tenant_id
 ## Tech stack
-- Backend:Djanjo(python)
+- Backend:Django(python)
 - Database:SQLite(development),shared schema with tenant_id isolation
+
+## Local setup
+- Clone the repository and open the backend folder
+- Install python dependencies and run Django migrations
+- Start the development server with python manage.py runsever
