@@ -16,3 +16,6 @@ and each company can only see its own data.
 - Multi-tenancy model: shared database with a tenant_id column
 - Every table has a tenant_id
 - Every request is filtered by tenant_id
+## Tech stack
+- Backend:Djanjo(python)
+- Database:SQLite(development),shared schema with tenant_id isolation
