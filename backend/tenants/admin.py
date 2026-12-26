@@ -3,8 +3,8 @@ from.models import Tenant
 @admin.register(Tenant)
 class TenantAdmin(admin.ModelAdmin):
     list_display=('id','name','slug','created_at','is_active')
-    list_filter=('is_acive',)
+    list_filter=('is_active',)
     search_fields=('name','slug')
-    prepopulated_fields={'slug':('name')}
+    prepopulated_fields={'slug':('name',)}
 
 # Register your models here.
